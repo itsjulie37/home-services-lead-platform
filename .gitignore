@@ -1,0 +1,40 @@
+# ---- Secrets: NEVER commit ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# ---- Node.js ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+coverage/
+
+# ---- SQL Server: backups and data files ----
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.trn
+
+# ---- SSMS / Visual Studio ----
+*.ssmssqlproj.user
+*.suo
+*.user
+.vs/
+
+# ---- Editors / OS ----
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Private business material (keep outside this public repo) ----
+private/
+business-private/
