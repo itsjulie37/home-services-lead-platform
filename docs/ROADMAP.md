@@ -23,7 +23,7 @@ Each phase ends with working code, tests and a documentation update pushed to Gi
 - [x] Stored procedures for lead creation, status changes, distribution, contractor sales activity
 - [x] Synthetic seed data
 - [x] Automated database tests
-- [ ] Run everything on the local SQL Server and confirm 23/23 tests pass
+- [x] Run everything on the local SQL Server and confirm 23/23 tests pass
 - [ ] Screenshot of the database diagram and test results added to `docs/images/`
 
 ## ⬜ Phase 3: Backend API (Dec 23 – Jan 3)

@@ -45,7 +45,7 @@ Doing this correctly is harder than a contact form. The platform has to:
                            ▼  mssql driver, calls stored procedures
                 ┌──────────────────────┐
                 │  SQL Server          │   13 tables · 4 views · 4 procedures
-                │  Home_leads     │   constraints + transactional rules
+                │  Home_leads          │   constraints + transactional rules
                 └──────────────────────┘
 ```
 
